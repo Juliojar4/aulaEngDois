@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denúncia Segura</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Canal de Denúncia Segura</h1>
+      <p>
+        Faça denúncias sem identificação, de forma organizada e responsável.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>Registrar denúncia</h2>
+      <form id="denunciaForm">
+        <h3>Categorias de denúncia</h3>
+
+        <div class="category-grid">
+          <fieldset>
+            <legend>A) Segurança e Violência</legend>
+            <label><input type="checkbox" name="categoria" value="Violência contra a mulher" /> Violência contra a mulher</label>
+            <label><input type="checkbox" name="categoria" value="Violência contra crianças" /> Violência contra crianças</label>
+            <label><input type="checkbox" name="categoria" value="Violência contra idosos" /> Violência contra idosos</label>
+            <label><input type="checkbox" name="categoria" value="Furto/Roubo" /> Furto/Roubo</label>
+            <label><input type="checkbox" name="categoria" value="Drogas" /> Drogas</label>
+            <label><input type="checkbox" name="categoria" value="Atividade suspeita" /> Atividade suspeita</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>B) Direitos e Conduta</legend>
+            <label><input type="checkbox" name="categoria" value="Assédio moral/sexual" /> Assédio moral/sexual</label>
+            <label><input type="checkbox" name="categoria" value="Bullying/Cyberbullying" /> Bullying/Cyberbullying</label>
+            <label><input type="checkbox" name="categoria" value="Discriminação" /> Discriminação</label>
+            <label><input type="checkbox" name="categoria" value="Direitos humanos" /> Direitos humanos</label>
+            <label><input type="checkbox" name="categoria" value="Denúncia institucional" /> Denúncia institucional</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>C) Meio Ambiente e Bem-Estar</legend>
+            <label><input type="checkbox" name="categoria" value="Maus-tratos a animais" /> Maus-tratos a animais</label>
+            <label><input type="checkbox" name="categoria" value="Crimes ambientais" /> Crimes ambientais</label>
+            <label><input type="checkbox" name="categoria" value="Perturbação do sossego" /> Perturbação do sossego</label>
+            <label><input type="checkbox" name="categoria" value="Situações de risco" /> Situações de risco</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>D) Cidade e Serviços</legend>
+            <label><input type="checkbox" name="categoria" value="Infraestrutura urbana" /> Infraestrutura urbana</label>
+            <label><input type="checkbox" name="categoria" value="Serviços públicos" /> Serviços públicos</label>
+            <label><input type="checkbox" name="categoria" value="Transporte e trânsito" /> Transporte e trânsito</label>
+            <label><input type="checkbox" name="categoria" value="Irregularidades escolares" /> Irregularidades escolares</label>
+          </fieldset>
+        </div>
+
+        <label class="block-label" for="descricao">Descrição da denúncia</label>
+        <textarea id="descricao" required placeholder="Descreva o ocorrido com o máximo de detalhes..."></textarea>
+
+        <h3>Localização</h3>
+        <div class="location-grid">
+          <label>
+            Bairro
+            <input id="bairro" type="text" required placeholder="Ex: Centro" />
+          </label>
+          <label>
+            Rua
+            <input id="rua" type="text" required placeholder="Ex: Rua das Flores" />
+          </label>
+          <label>
+            Ponto de referência
+            <input id="referencia" type="text" placeholder="Ex: Próximo à escola" />
+          </label>
+        </div>
+
+        <h3>Evidências (simulado)</h3>
+        <div class="evidence-grid">
+          <label>
+            Imagem
+            <input id="imagem" type="file" accept="image/*" />
+          </label>
+          <label>
+            Vídeo
+            <input id="video" type="file" accept="video/*" />
+          </label>
+          <label>
+            Documento
+            <input id="documento" type="file" accept=".pdf,.doc,.docx,.txt" />
+          </label>
+        </div>
+
+        <button type="submit">Enviar denúncia</button>
+        <p id="formMsg" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Acompanhar status</h2>
+      <form id="consultaForm" class="consulta-form">
+        <label for="protocoloConsulta">Número do protocolo</label>
+        <input id="protocoloConsulta" type="text" placeholder="Ex: DEN-ABC123-789" required />
+        <button type="submit">Consultar</button>
+      </form>
+
+      <div id="resultadoConsulta" class="resultado"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

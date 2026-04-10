@@ -1,0 +1,164 @@
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --primary: #2f59d9;
+  --text: #1f2937;
+  --muted: #64748b;
+  --border: #dbe3f1;
+  --ok: #147d35;
+  --warn: #a06b00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px 32px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.hero p {
+  margin: 8px 0 20px;
+  color: var(--muted);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 14px rgba(30, 41, 59, 0.06);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+h3 {
+  margin: 18px 0 10px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1e3a8a;
+  padding: 0 4px;
+}
+
+fieldset label {
+  display: block;
+  margin: 7px 0;
+  font-size: 0.95rem;
+}
+
+.block-label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+textarea,
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 6px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.location-grid,
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+button {
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-top: 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+.message {
+  margin-top: 10px;
+  color: var(--ok);
+  font-weight: bold;
+}
+
+.consulta-form {
+  display: grid;
+  gap: 8px;
+  max-width: 420px;
+}
+
+.resultado {
+  margin-top: 14px;
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.timeline li {
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.timeline li.ativo {
+  border-color: #bfdbfe;
+  color: #0f172a;
+  background: #eff6ff;
+  font-weight: bold;
+}
+
+.info {
+  color: var(--warn);
+}
